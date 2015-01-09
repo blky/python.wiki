@@ -1,3 +1,6 @@
 Welcome to the python wiki!
-* http://www.pythonlearn.com/html-009/
+* [python book](http://www.pythonlearn.com/book.php)
+* [women who code resource link ](https://github.com/WomenWhoCode/guidelines-resources/blob/master/learn_to_program.md)
+* [py class ](https://github.com/PyClass/PyClass-lesson-plans)
+* [pymotw](http://pymotw.com/2/contents.html)
 * http://www.chuanke.com/
