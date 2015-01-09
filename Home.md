@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+* [python noisebridge](https://www.noisebridge.net/wiki/PyClass)
 * [python book](http://www.pythonlearn.com/book.php)
 * [women who code resource link ](https://github.com/WomenWhoCode/guidelines-resources/blob/master/learn_to_program.md)
 * [py class ](https://github.com/PyClass/PyClass-lesson-plans)
