@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+* [learning python](http://www.pythonlearn.com/)
 * [python noisebridge](https://www.noisebridge.net/wiki/PyClass)
 * [python book](http://www.pythonlearn.com/book.php)
 * [python book 2](http://www.greenteapress.com/thinkpython/thinkCSpy/html/)
