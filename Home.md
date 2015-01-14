@@ -1,5 +1,5 @@
 Welcome to the python wiki!
-
+* [python online classes](http://www.python-course.eu/python3_course.php)
 * [google python classes](https://www.youtube.com/watch?v=tKTZoB2Vjuk&list=PLC8825D0450647509)
 * [learning python](http://www.pythonlearn.com/)
 * [python noisebridge](https://www.noisebridge.net/wiki/PyClass)
