@@ -1,5 +1,5 @@
 Welcome to the python wiki!
-
+* [more python](http://www.tutorialspoint.com/python/python_classes_objects.htm)
 * [sqlite 3 cmd](http://www.thegeekstuff.com/2012/09/sqlite-command-examples/)
 * [python online classes](http://www.python-course.eu/python3_course.php)
 * [google python classes](https://www.youtube.com/watch?v=tKTZoB2Vjuk&list=PLC8825D0450647509)
