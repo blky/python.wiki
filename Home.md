@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+* [recommendde python projects](http://www.reddit.com/r/Python/comments/1ls7vq/best_written_projects_on_python_github/)
 * [more python](http://www.tutorialspoint.com/python/python_classes_objects.htm)
 * [sqlite 3 cmd](http://www.thegeekstuff.com/2012/09/sqlite-command-examples/)
 * [python online classes](http://www.python-course.eu/python3_course.php)
