@@ -1,4 +1,6 @@
 Welcome to the python wiki!
+
+* [python package and import](http://www.4byte.cn/question/344748/import-python-class-into-another-folder-in-a-package.html)
 * [recommendde python projects](http://www.reddit.com/r/Python/comments/1ls7vq/best_written_projects_on_python_github/)
 * [more python](http://www.tutorialspoint.com/python/python_classes_objects.htm)
 * [sqlite 3 cmd](http://www.thegeekstuff.com/2012/09/sqlite-command-examples/)
