@@ -1,6 +1,6 @@
 Welcome to the python wiki!
 * [vmware](https://www.youtube.com/watch?v=iQfTuAdLfYw)
-* [dive into python](http://woodpecker.org.cn/diveintopython/toc/index.html
+* [dive into python](http://woodpecker.org.cn/diveintopython/toc/index.html)
 ---
 * [dive into python 3 - english](http://www.diveintopython3.net/index.html)
 ---
