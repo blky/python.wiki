@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+* [nice online text editor sharing tool (coding)](http://collabedit.com/)
 * [vmware](https://www.youtube.com/watch?v=iQfTuAdLfYw)
 * [dive into python](http://woodpecker.org.cn/diveintopython/toc/index.html)
 ---
