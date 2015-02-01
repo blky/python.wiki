@@ -1,4 +1,6 @@
 Welcome to the python wiki!
+* [python online course](https://class.coursera.org/programming2-001)
+* [python course](http://www.python-course.eu/python3_formatted_output.php)
 * [nice online text editor sharing tool (coding)](http://collabedit.com/)
 * [vmware](https://www.youtube.com/watch?v=iQfTuAdLfYw)
 * [dive into python](http://woodpecker.org.cn/diveintopython/toc/index.html)
