@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+* [regular expression cheatsheet](https://github.com/tartley/python-regex-cheatsheet/blob/master/cheatsheet.rst)
 * [pyton resource](http://pythonstudygroup.github.io/)
 * [python online course](https://class.coursera.org/programming2-001)
 * [python course](http://www.python-course.eu/python3_formatted_output.php)
