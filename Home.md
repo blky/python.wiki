@@ -1,3 +1,9 @@
+2/20/2018
+----------------
+https://docs.python.org/3.6/index.html
+https://www.coursera.org/learn/python-data-analysis/lecture/A223j/python-functions
+
+-------------------
 Welcome to the python wiki!
 * [regular expression cheatsheet](https://github.com/tartley/python-regex-cheatsheet/blob/master/cheatsheet.rst)
 * [regular expression cheat sheet 2](https://www.debuggex.com/cheatsheet/regex/python)
