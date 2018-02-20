@@ -1,6 +1,7 @@
 2/20/2018
 ----------------
 https://docs.python.org/3.6/index.html
+
 https://www.coursera.org/learn/python-data-analysis/lecture/A223j/python-functions
 
 -------------------
