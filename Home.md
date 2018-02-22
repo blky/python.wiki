@@ -1,5 +1,7 @@
-2/20/2018
+2018
 ----------------
+http://rgruet.free.fr/PQR26/PQR2.6.html
+
 http://rgruet.free.fr/PQR26/PQR2.6.html
 https://docs.python.org/3.6/index.html
 
