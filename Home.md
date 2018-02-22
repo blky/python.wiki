@@ -1,8 +1,7 @@
 2018
 ----------------
 http://rgruet.free.fr/PQR26/PQR2.6.html
-
-http://rgruet.free.fr/PQR26/PQR2.6.html
+ 
 https://docs.python.org/3.6/index.html
 
 https://www.coursera.org/learn/python-data-analysis/lecture/A223j/python-functions
